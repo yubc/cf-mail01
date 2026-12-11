@@ -1,0 +1,19 @@
+name = "cf-mail01"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cf_mail_db"
+database_id = "62e9ebc7-d580-4186-9af7-eca668b93274"
+
+[[r2_buckets]]
+binding = "R2"
+bucket_name = "cf-mail-storage"
+
+[vars]
+ADMIN_PASSWORD = "oLJ7X92GVEyUKQqJNAeR"
+
+[assets]
+directory = "dist/client"
+run_worker_first = ["/api", "/api/*"]
